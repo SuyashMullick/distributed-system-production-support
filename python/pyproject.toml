@@ -1,0 +1,6 @@
+[project]
+name = "production-investigation-pipeline"
+version = "1.0.0"
+description = "Analysis pipeline for sensor system"
+requires-python = ">=3.11"
+dependencies = []

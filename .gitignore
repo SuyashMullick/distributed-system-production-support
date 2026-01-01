@@ -1,0 +1,25 @@
+# Build artifacts
+build/
+*.so
+*.o
+*.out
+
+# Runs and logs
+runs/
+*.jsonl
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editor and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Virtual environment
+venv/
+.env
