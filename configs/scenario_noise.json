@@ -1,0 +1,9 @@
+{
+    "node_id": 4,
+    "udp_target_ip": "127.0.0.1",
+    "udp_target_port": 5000,
+    "frame_rate_hz": 10,
+    "heartbeat_rate_hz": 1,
+    "initial_clock_offset_ns": 0,
+    "failure_profile": "environmental_noise"
+}
